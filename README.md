@@ -1,5 +1,6 @@
  
 ## 🌐 Socials:
+[![AWS Academy Graduate - Cloud Foundations](https://img.shields.io/badge/AWS_Academy-Cloud_Foundations-232F3E?logo=amazonaws&logoColor=white)](https://www.credly.com/badges/a50190a8-a402-4233-b592-6a879f201d0d/linked_in?t=thmxkw)
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/mohammadfaishalrain) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mohammadfaishalrain1) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammadfaishalrain) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@mohammadfaishalrain) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/MohdFaishalRain) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@mohammadfaishalrain-07) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohammadfaishal112@gmail.com) 
 
 # 💻 Tech Stack:
